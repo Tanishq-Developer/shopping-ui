@@ -1,0 +1,30 @@
+body {
+    background: linear-gradient(135deg, #43a047, #1b5e20); /* Success Greens */
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+}
+
+h1 {
+    font-weight: 300;
+    letter-spacing: 1px;
+    margin: 20px 0;
+}
+
+h2 a {
+    color: #ffffff;
+    text-decoration: underline;
+    opacity: 0.9;
+}
+
+h2 a:hover {
+    opacity: 1;
+}
+
+.placeorder img {
+    filter: drop-shadow(0 4px 8px rgba(0,0,0,0.2));
+}

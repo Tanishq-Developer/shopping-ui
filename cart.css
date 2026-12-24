@@ -1,0 +1,91 @@
+/* body{
+    background-color:#b8d4d2;
+}
+
+.box {
+  position: relative;
+  display: inline-block;
+  
+}
+
+.tick {
+  position: absolute;
+  right: -80px;  /* move to right */
+  /* top: 50%;
+  transform: translateY(-50%); */
+  
+  /* background: green; */
+  /* color: white;
+  padding: 5px 10px;
+  border-radius: 20px;
+} */
+
+/* h1 {
+  position: absolute;
+  right: -300px;  /* move to right */
+  /* top: 50%;
+  transform: translateY(-100%); */
+  
+  /* background: green; */
+  /* color: rgb(3, 1, 1);
+  padding: 5px 10px;
+  border-radius: 20px;
+} */
+
+/* button{
+    background-color: rgb(232, 141, 30);
+    cursor: pointer;
+}    */
+/* 
+button:hover{
+    background-color: rgb(220, 162, 15);
+}   */
+   
+/* Combined improvements for Cart and Place Order */
+/* cart.css */
+body {
+    background-color: #f4f7f6; /* Updated to a cleaner color */
+    font-family: 'Segoe UI', sans-serif;
+    display: flex;
+    justify-content: center;
+    padding-top: 50px;
+}
+
+.box {
+    text-align: center;
+}
+
+/* This aligns the checkmark and text in one line */
+.status-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px; /* Space between icon and text */
+    margin: 20px 0;
+}
+
+.status-icon {
+    width: 40px;
+    height: 40px;
+}
+
+h1 {
+    font-size: 1.8rem;
+    color: #2c3e50;
+    margin: 0; /* Remove default margins to keep alignment tight */
+}
+
+button {
+    background-color: #3f51b5;
+    color: white;
+    padding: 12px 40px;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #303f9f;
+}
